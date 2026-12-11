@@ -1,0 +1,8 @@
+:root{--bg:#030a0b;--teal:#4fd8c8;--mint:#8ff0e4;--org:#ff8f3f;--txt:#cfeee9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.65 "Segoe UI",system-ui,sans-serif;
+background-image:linear-gradient(rgba(79,216,200,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(79,216,200,.05) 1px,transparent 1px);background-size:32px 32px}
+main{max-width:760px;margin:60px auto;padding:36px 40px;border:1px solid #15413d;background:rgba(3,14,15,.92);
+clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px)}
+h1{font:600 15px "Cascadia Mono",Consolas,monospace;letter-spacing:.5em;color:var(--teal);margin:0 0 4px}
+h2{font-weight:500;color:var(--mint);margin:28px 0 8px;font-size:20px}.sub{font:12px Consolas,monospace;letter-spacing:.2em;color:var(--org)}
+a{color:var(--org)}footer{margin-top:32px;font:12px Consolas,monospace;color:#5e9c95;letter-spacing:.1em}
